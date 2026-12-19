@@ -1,0 +1,233 @@
+body {
+    overflow-x: hidden;
+}
+
+.my-bg:hover {
+    color: #fff;
+    background-color: #e61f12;
+}
+
+.btn:hover {
+    color: #fff;
+}
+
+.mx {
+    margin-left: 100px;
+}
+
+.margin {
+    margin-left: 150px;
+}
+
+@media (max-width:991px) {
+    .navbar-nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-item {
+        width: 100%;
+    }
+}
+
+.icon {
+    display: none;
+}
+
+.hero {
+    margin-top: 10px;
+    background-image: url(../img/banner-6@2x-scaled.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-attachment: fixed;
+    height: 650px;
+    position: relative;
+}
+
+.filter {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 15, 15, 0.137);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.width {
+    width: 80%;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 40px;
+}
+
+@media screen and (min-width: 768px) {
+    .width1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+    }
+}
+
+.bg {
+    background-color: #e61f12;
+}
+
+.bg-border {
+    background-color: transparent;
+}
+
+.border1 {
+    width: 35%;
+    border-radius: 50%;
+}
+
+.border2 {
+    width: 16%;
+    border-radius: 50%;
+}
+
+@media screen and (min-width: 768px) {
+    .width-md {
+        width: 30%;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .width-md1 {
+        width: 70%;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .hero-title {
+        font-size: 48px;
+        width: 75%;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .card-red {
+        transform: translateY(220px);
+    }
+}
+
+.mt {
+    margin-top: 60%;
+}
+
+@media screen and (min-width: 768px) {
+    .mt1 {
+        margin-top: 70px;
+    }
+}
+
+.text {
+    color: #e61f12;
+}
+
+@media screen and (min-width: 768px) {
+    .width-lg {
+        width: 26%;
+    }
+}
+
+.w {
+    width: 95%;
+    border-radius: 10px 10px 30px 10px;
+}
+
+.font {
+    font-size: 36px;
+}
+
+.font2 {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.font3 {
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.my-bg1 :hover {
+    color: #e61f12;
+}
+
+
+@media screen and (min-width: 768px) {
+    .h {
+        width: 80%;
+        height: 800px;
+        object-fit: cover;
+        border-radius: 10px 10px 10px 70px;
+    }
+}
+
+.bg1 {
+    background-color: #fff9f5;
+}
+
+.box {
+    transition: 0.4s;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+.bg2 {
+    margin-top: 10px;
+    background-image: url(../img/banner-6@2x-scaled.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    background-position: center center;
+    position: relative;
+    height: 450px;
+    margin-bottom: 20px;
+}
+
+.filter1 {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 15, 15, 0.137);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.mt-6 {
+    margin-top: 100px;
+    margin-bottom: 25px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.fs10 {
+    font-size: 30px;
+}
+
+.block {
+    transition: 0.4s;
+}
+
+.block:hover {
+    background-color: #000;
+}
+
+.ff {
+    font-size: 18px;
+}
+
+.bg3 {
+    width: 100%;
+    height: 80px;
+    background-color: #e61f12;
+}
+
+.red-haver:hover {
+    background-color: #e61f12;
+}

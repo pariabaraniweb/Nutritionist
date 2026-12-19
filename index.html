@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutritionist</title>
+    <!-- style css -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- favicon -->
+    <link rel="icon" href="assets/img/favicon.svg">
+    <!-- bootstrap download -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+</head>
+
+<body>
+    <header class="">
+        <nav class="navbar navbar-expand-lg w-100 ">
+            <div class="container-lg">
+                <a class="navbar-brand" href="#">
+                    <img src="assets/img/nutritionist-logo-svg.svg" alt="logo" class="w-100 p-3">
+                </a>
+                <button class="navbar-toggler border-0 mx-3" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav d-flex justify-content-center align-items-center gap-4 mx">
+                        <li class="nav-item  dropdown">
+                            <a class="nav-link active text-danger nav-link dropdown-toggle" aria-current="page" href="#"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+                            <ul class="dropdown-menu my-bg border-0 btn">
+                                <li class="my-bg"><a class="btn" href="#">Home-Alternate</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-black" href="#">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-black" href="#">Rrcipes</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-black" href="#">Guides</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-black" href="#">Journal</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-black" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Shop
+                            </a>
+                            <ul class="dropdown-menu border-0">
+                                <li class="my-bg"><a class=" btn" href="#">Simple product</a></li>
+                                <li class="my-bg"><a class="btn" href="#">Variable product</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-black" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="d-none d-lg-flex flex-row justify-content-center align-items-center gap-4 margin">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                        class="bi bi-basket2-fill icons" viewBox="0 0 16 16">
+                        <path
+                            d="M5.929 1.757a.5.5 0 1 0-.858-.514L2.217 6H.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h.623l1.844 6.456A.75.75 0 0 0 3.69 15h8.622a.75.75 0 0 0 .722-.544L14.877 8h.623a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1.717L10.93 1.243a.5.5 0 1 0-.858.514L12.617 6H3.383zM4 10a1 1 0 0 1 2 0v2a1 1 0 1 1-2 0zm3 0a1 1 0 0 1 2 0v2a1 1 0 1 1-2 0zm4-1a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                        class="bi bi-person icons" viewBox="0 0 16 16">
+                        <path
+                            d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z" />
+                    </svg>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="filter">
+                <div class="container-xxl d-md-flex flex-md-row justify-content-md-around align-items-md-center z-n1">
+                    <div class="pt-5">
+                        <p class="text-light text-center width mx-auto width1 text-md-start mx-md-0">
+                            Eating healthy does not need to be a chore. Instead, it can be a culinary adventure.</p>
+                        <h1 class="text-center text-md-start mx-auto mx-md-0 hero-title text-light w-75">Teach your
+                            family to have a healthy relationship
+                            with food.</h1>
+                        <div class="d-flex flex-column gap-3 flex-md-row mt-5">
+                            <button class="p-3  bg border-0 rounded-2 text-light fs-5 block">Learn about
+                                nutrition</button>
+                            <button class="p-3 px-5 bg-border border-0 text-light fs-5">Try free for 7 days</button>
+                        </div>
+                    </div>
+                    <div
+                        class="bg p-4 rounded-3 d-flex flex-column justify-content-center align-items-center card-red width-md">
+                        <img class="p-4 border1 w-50" src="assets/img/avatar-3@2x-200x200.jpg" alt="">
+                        <h3 class="text-light">Hey,I'm Virginia!</h3>
+                        <p class="text-center text-light mb-4 width-md1">Donec sollicitudin molestin malesuada. <br>
+                            Vivamus suscipit
+                            tortor eget felis porttitor <br>
+                            volutpat praesent sapien massa.</p>
+                        <img src="assets/img/signature-200x78.jpg" alt="">
+                    </div>
+                </div>
+            </span>
+        </section>
+
+        <section class="container-xxl">
+            <div class="mt mt1 d-lg-flex flex-lg-row">
+                <div
+                    class="d-flex flex-row justify-content-center align-items-center gap-5 mb-5 align-items-md-start justify-content-md-start">
+                    <img class="border2 width-lg" src="assets/img/info-1@2x-200x200.jpg" alt="">
+                    <div class="d-flex flex-column">
+                        <h4>Health & wellness guides</h4>
+                        <p>Massa turpis ullamcorper
+                            <span class="d-block d-md-inline d-lg-block"> congue in in adipiscing ornare.</span>
+                        </p>
+                        <a class="text " href="#">Learn more</a>
+                    </div>
+                </div>
+                <div
+                    class="d-flex flex-row justify-content-center align-items-center gap-5 mb-5 align-items-md-start justify-content-md-start">
+                    <img class="border2  width-lg" src="assets/img/info-2@2x-200x200.jpg" alt="">
+                    <div class="d-flex flex-column">
+                        <h4>Body & fitness guides</h4>
+                        <p>Id ornare nullam ut libero
+                            <span class="d-block d-md-inline d-lg-block"> pellentesque eu orci bibendum.</span>
+                        </p>
+                        <a class="text " href="#">Learn more</a>
+                    </div>
+                </div>
+                <div
+                    class="d-flex flex-row justify-content-center align-items-center gap-5 mb-5 align-items-md-start justify-content-md-start">
+                    <img class="border2  width-lg" src="assets/img/info-6@2x-200x200.jpg" alt="">
+                    <divclass="d-flex flex-column">
+                        <h4>Diet & nutrition guides</h4>
+                        <p>Massa turpis ullamcorper
+                            <span class="d-block d-md-inline d-lg-block">congue in in adipiscing ornare.</span>
+                        </p>
+                        <a class="text" href="#">Learn more</a>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="container-xxl">
+            <div class="d-md-flex flex-md-row-reverse justify-content-md-center align-items-md-center mt-lg-5 mb-lg-4">
+                <div class="d-flex justify-content-center align-items-center">
+                    <img class="w mb-5 img-fluid d-block d-md-none" src="assets/img/info-13@2x-600x311.jpg" alt="">
+                    <img class="img-fluid d-none d-md-block h" src="assets/img/info-19@2x.jpg" alt="">
+                </div>
+                <div class="p-4">
+                    <h1 class="text-black font mb-3 lh-base ">One cannot think well, <br>love well, sleep well, if
+                        <br>one has not dined well.
+                    </h1>
+                    <p class="font2 mb-5">Fames amet, amet elit nulla tellus, arcu pulvinar <span> bibendum leo. Nunc
+                            tristique eu enim sem mattis.</span></p>
+                    <div>
+                        <button class=" p-2 px-4 font2 rounded-2 text-light bg-black">Learn about nutrition</button>
+                        <button class="border-0 px-4 font2 my-bg1">Buy Avada now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container-xxl bg1 mt-4">
+            <!-- 12 col -->
+            <div class="row">
+                <div
+                    class="mt-3 p-5 d-md-block d-md-flex flex-md-row justify-content-md-between align-items-md-center gap-2">
+                    <h3 class="mt- font3">Latest recipes</h3>
+                    <a class="text-black my-bg1 d-md-block" href="#">View all recipes</a>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-2@2x-600x613.jpg" alt="">
+                    <h6 class="text-black">Black bean and quinoa burger</h6>
+                    <span class="mb-5">20 mins |500 calories</span>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-7@2x-600x613.jpg" alt="">
+                    <h6 class="text-black">Healthy weekend breakfast brunch</h6>
+                    <span class="mb-5">10 mins |300 calories</span>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-6@2x-600x613.jpg" alt="">
+                    <h6 class="text-black">Pumpkin soup with grilled almonds</h6>
+                    <span class="mb-5">50 mins |620 calories</span>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-1@2x-600x613.jpg" alt="">
+                    <h6 class="text-black">Thin crust spinach and mozzarella pizza</h6>
+                    <span class="mb-5">45 mins |800 calories</span>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-1-400x400.jpg" alt="">
+                    <h6 class="text-black">Rasberry Apple Pie</h6>
+                    <span class="mb-5">30 mins |1000 calories</span>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-9@2x-400x409.jpg" alt="">
+                    <h6 class="text-black">Cherries and vanilla cream cake</h6>
+                    <span class="mb-5">20 mins |1200 calories</span>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-4@2x-400x409.jpg" alt="">
+                    <h6 class="text-black">Spicy fries with vegetables salsa and melted cheese</h6>
+                    <span class="mb-5">20 mins |600 calories</span>
+                </div>
+                <div
+                    class="col-12 px-5 d-flex flex-column justify-content-center align-items-center box col-md-6 col-lg-3">
+                    <img class="w-100 w mb-4" src="assets/img/recipe-3@2x-400x409.jpg" alt="">
+                    <h6 class="text-black">Creamy miso brussels sprout fettucine</h6>
+                    <span class="mb-5">40 mins |800 calories</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg2">
+            <span class="filter1">
+                <div class="container-xxl z-1">
+                    <div>
+                        <p class="mt-6 text-light text-center">Ac non cras urna eget faucibus felis elit.</p>
+                        <h2 class="text-light text-center fs10">Teach your family to have a healthy <br> relationship
+                            with food.</h2>
+                        <button class="p-3 d-block bg border-0 rounded-2 text-light fs-5 mt-5 m-auto block">Buy Avada
+                            now</button>
+                    </div>
+                </div>
+            </span>
+        </section>
+    </main>
+
+    <footer class="container-xxl">
+        <div class="row">
+            <div
+                class="col-md-6 d-md-flex flex-md-row justify-content-md-between align-items-md-center gap-md-5 p-lg-5">
+                <h4 class="p-4 fs-1 text-black col-md-9">One cannot think well, love well, sleep well, if one has not
+                    dined well.
+                </h4>
+                <div class="col-11 text-center text-start">
+                    <h5 class="text-black fs-2">Subscribe to the newsletter</h5>
+                    <p class="ff fw-medium text-black text-lg-center mb-5">Fames amet, amet elit nulla tellus, arcu.</p>
+                    <div class="flex-column">
+                        <input class="p-3 px-3 text-muted rounded-2 border-dark-subtle border-1 mx-lg-4 part"
+                            type="email" value="Insert your email...*">
+                        <button
+                            class="p-3 bg-black text-light mb-5 rounded-2 border-0 px-5 red-haver">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="bg3 p-4 d-flex justify-content-center align-items-center">
+        <p class="text-light mt-3">© 2012 - 2026 • Avada is a Website Builder for WordPress and eCommerce • All Rights
+            Reserved • Paria Barani</p>
+    </div>
+
+    <!-- js -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
